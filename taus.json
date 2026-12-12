@@ -1,0 +1,15 @@
+{
+ "Watchdog-Beta": 0.8925645855160227,
+ "GNDA-rules": 0.7818335955833229,
+ "LTECNN-snap": 0.8723738849163053,
+ "Bandit-TS": 0.8916346180686966,
+ "RecFilter": 0.8928344233229667,
+ "Passive-TDS": 0.9640356171131134,
+ "ProbeCast": 0.8985941135883331,
+ "Abl: w/o directed scheduling": 0.9640356171131134,
+ "Abl: w/o co-witnesses": 0.9487411534786224,
+ "Abl: w/o Hello verification": 0.9998093402385712,
+ "Abl: w/o robust fusion": 0.9999999868252328,
+ "Abl: w/o loss correction": 0.9991010174035615,
+ "Abl: w/o temporal detector": 0.8878097737554844
+}
